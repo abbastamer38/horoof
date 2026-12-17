@@ -386,7 +386,7 @@ a:hover {
   color: var(--terracotta);
   white-space: nowrap;
   padding-bottom: 2px;
-  background-image: linear-gradient(transparent 76%, var(--gold-soft) 76%, var(--gold-soft) 97%, transparent 97%);
+  background-image: linear-gradient(transparent 84%, var(--gold-soft) 84%, var(--gold-soft) 98%, transparent 98%);
   background-repeat: no-repeat;
   background-size: 100% 100%;
   -webkit-box-decoration-break: clone;
